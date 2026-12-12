@@ -1,4 +1,6 @@
-/* Oasys — cadastro self-service (página /comecar/). Fala com os endpoints /central/ do ERP. Sem dependências. */
+/* Oasys — cadastro self-service (página /comecar/). Fala com os endpoints /central/ do ERP. Sem dependências.
+   DESLIGADO (task #43): nenhuma página carrega este arquivo e o ERP não atende mais /central/cadastro.
+   Mantido só como referência. */
 (function () {
   'use strict';
 

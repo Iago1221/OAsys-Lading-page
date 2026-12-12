@@ -128,14 +128,15 @@
       var nota = configurador.querySelector('[data-cta-nota]');
       var contratar = configurador.querySelector('[data-contratar]');
 
-      if (catalogo.cadastroAberto) {
-        cta.textContent = 'Testar grátis por ' + catalogo.trialDias + ' dias';
-        nota.textContent = 'Sem cartão. Você escolhe o plano quando decidir contratar.';
-      } else {
-        cta.textContent = 'Falar com a Oasys';
-        cta.href = 'https://wa.me/554731804931';
-        nota.textContent = 'O cadastro pelo site abre em breve.';
-      }
+      // Task #43: o cadastro self-service pelo site foi desligado por segurança; o teste começa sempre pelo WhatsApp.
+      // if (catalogo.cadastroAberto) {
+      //   cta.textContent = 'Testar grátis por ' + catalogo.trialDias + ' dias';
+      //   nota.textContent = 'Sem cartão. Você escolhe o plano quando decidir contratar.';
+      // } else {
+      cta.textContent = 'Testar grátis: chamar no WhatsApp';
+      cta.href = 'https://wa.me/554731804931?text=' + encodeURIComponent('Olá! Quero testar o Oasys.');
+      nota.textContent = 'A equipe da Oasys cria o seu ambiente e mostra o sistema com você.';
+      // }
 
       contratar.hidden = !catalogo.checkoutAberto;
 
